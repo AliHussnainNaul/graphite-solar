@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Graphite Energy Co. — Solar Design & Documentation</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="16" fill="#f97316"/>
+            <path d="M16 6L8 12V20L16 26L24 20V12L16 6Z" fill="white" opacity="0.9"/>
+            <circle cx="16" cy="16" r="4" fill="#f97316"/>
+          </svg>
+        </div>
+        <div class="logo-text-block">
+          <span class="logo-name">Graphite Energy Co.</span>
+          <span class="logo-tagline">Solar Back-Office Specialists</span>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#how">How It Works</a>
+        <a href="#contact" class="btn btn-primary">Get a Quote</a>
+      </div>
+      <button class="nav-hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#how" onclick="toggleMenu()">How It Works</a>
+      <a href="#contact" onclick="toggleMenu()">Get a Quote</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-image-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg viewBox="0 0 16 16" fill="currentColor"><circle cx="8" cy="8" r="4"/></svg>
+          Available for new jobs
+        </div>
+        <h1>Your solar back-office,<br /><span class="hero-highlight">handled.</span></h1>
+        <p>Graphite Energy Co. takes care of the design, documentation, and grid applications — so you can stay on the tools and keep the jobs moving.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-hero-primary">Get a Free Quote</a>
+          <a href="#services" class="btn btn-hero-ghost">See Our Services</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            No lock-in contracts
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Pay per job
+          </div>
+          <div class="trust-item">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+            Clean &amp; compliant
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="40" r="40" fill="#f0f9ff"/>
+              <circle cx="40" cy="32" r="14" fill="#cbd5e1"/>
+              <ellipse cx="40" cy="66" rx="22" ry="14" fill="#cbd5e1"/>
+            </svg>
+          </div>
+          <div class="profile-info">
+            <h3>Graphite Energy Co.</h3>
+            <p class="profile-title">Solar Back-Office Specialists</p>
+            <p class="profile-location">
+              <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C5.24 0 3 2.24 3 5c0 3.75 5 11 5 11s5-7.25 5-11c0-2.76-2.24-5-5-5zm0 6.5C7.17 6.5 6.5 5.83 6.5 5S7.17 3.5 8 3.5 9.5 4.17 9.5 5 8.83 6.5 8 6.5z"/></svg>
+              Victoria, Australia
+            </p>
+          </div>
+          <div class="profile-divider"></div>
+          <div class="profile-stats">
+            <div class="pstat">
+              <span class="pstat-num">Resi</span>
+              <span class="pstat-label">to Complex</span>
+            </div>
+            <div class="pstat">
+              <span class="pstat-num">Fast</span>
+              <span class="pstat-label">Turnaround</span>
+            </div>
+            <div class="pstat">
+              <span class="pstat-num">100%</span>
+              <span class="pstat-label">Compliant</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-card">Get a Quote Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat">
+        <span class="stat-num">Powercor</span>
+        <span class="stat-label">Grid Applications</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">AusNet</span>
+        <span class="stat-label">Grid Applications</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">1–3 Day</span>
+        <span class="stat-label">Typical Turnaround</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">Per Job</span>
+        <span class="stat-label">Simple Pricing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <p class="section-label">About Graphite Energy Co.</p>
+        <h2>We handle the backend.<br />You handle the install.</h2>
+        <p>Solar installers shouldn't have to spend their nights buried in grid applications and design paperwork. Graphite Energy Co. was built specifically for Australian solar installers who want to spend less time on the backend and more time on the tools.</p>
+        <p>From single-phase residential jobs to more complex setups — everything is done clean, compliant, and ready to go. No lock-ins. No retainers. Just reliable, professional work when you need it.</p>
+        <a href="#contact" class="btn btn-primary">Work With Us</a>
+      </div>
+      <div class="about-features">
+        <div class="about-feature">
+          <div class="af-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h4>Fully Remote</h4>
+            <p>Everything handled online — no meetings, no delays. Send job details and get back clean deliverables.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="af-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div>
+            <h4>Fast Turnaround</h4>
+            <p>Most jobs turned around in 1–3 days so your installs stay on schedule and your customers stay happy.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="af-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          </div>
+          <div>
+            <h4>Compliant Deliverables</h4>
+            <p>Every document, design, and application prepared to standard — ready to submit or hand over without revision.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="af-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <div>
+            <h4>No Lock-Ins</h4>
+            <p>Pay per job, only when you need it. Scale up when you're flat out, pull back when things are quiet.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What We Do</p>
+        <h2>Everything behind the job, sorted.</h2>
+        <p class="section-sub">Every service is designed around what solar installers actually need — no fluff, just the work done right.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Install-Ready System Designs</h3>
+          <p>Full system designs sized, laid out, and ready for your installer from day one. No back-and-forth, no guesswork.</p>
+          <span class="service-tag">Design</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Pylon Layouts</h3>
+          <p>Accurate, site-specific pylon and racking layouts drawn to standard — everything your installer needs before they set foot on the roof.</p>
+          <span class="service-tag">Layout</span>
+        </div>
+
+        <div class="service-card service-card--featured">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <div class="featured-label">Most Requested</div>
+          <h3>Powercor &amp; AusNet Grid Applications</h3>
+          <p>Grid applications handled from start to finish — properly prepared, submitted, and followed up so nothing falls through the cracks.</p>
+          <span class="service-tag">Applications</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <h3>Job Packs</h3>
+          <p>Complete, install-day-ready job packs with everything your team needs in one clean document. No scrambling, no missing info.</p>
+          <span class="service-tag">Documentation</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <h3>Customer Handover Documentation</h3>
+          <p>Professional handover docs that make you look sharp — system summaries, warranty info, usage guides, all in one polished package.</p>
+          <span class="service-tag">Handover</span>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Single Phase to Complex Setups</h3>
+          <p>Whether it's a straightforward resi job or something more complex — the same clean, compliant output every time.</p>
+          <span class="service-tag">All Jobs</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">The Process</p>
+        <h2>Simple. Fast. Done right.</h2>
+        <p class="section-sub">Three steps and your job is off your plate.</p>
+      </div>
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="20" fill="#fff7ed"/><path d="M12 20l6 6 10-12" stroke="#f97316" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Send Your Job Details</h4>
+          <p>Shoot through the site details, system specs, and what you need. Email or message — whatever's easiest for you.</p>
+        </div>
+        <div class="step-connector">
+          <svg viewBox="0 0 60 20" fill="none"><path d="M0 10 Q30 0 60 10" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="5 4"/><polygon points="54,6 62,10 54,14" fill="#e2e8f0"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="20" fill="#fff7ed"/><path d="M13 20h14M20 13l7 7-7 7" stroke="#f97316" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>We Get to Work</h4>
+          <p>Design, documentation, and applications are handled remotely. Fast turnaround so your job stays on schedule.</p>
+        </div>
+        <div class="step-connector">
+          <svg viewBox="0 0 60 20" fill="none"><path d="M0 10 Q30 0 60 10" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="5 4"/><polygon points="54,6 62,10 54,14" fill="#e2e8f0"/></svg>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="20" fill="#fff7ed"/><path d="M14 20l4 4 8-8" stroke="#f97316" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h4>Ready to Go</h4>
+          <p>You receive everything clean and compliant — job pack, design, docs. All ready for install day or submission.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <h2>Flat out or just sick of the paperwork?</h2>
+        <p>Send through a job and see how easy it is to get it off your plate.</p>
+      </div>
+      <a href="#contact" class="btn btn-cta-white">Get Started Today &rarr;</a>
+    </div>
+  </section>
+
+  <!-- CONTACT / QUOTE FORM -->
+  <section class="contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-left">
+        <p class="section-label">Get a Quote</p>
+        <h2>Ready to send a job through?</h2>
+        <p>Fill in the details below and we'll get back to you with a quote — fast.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="cd-label">Email</span>
+              <span class="cd-value">hello@graphiteenergy.com.au</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="cd-label">Location</span>
+              <span class="cd-value">Victoria, Australia (Remote)</span>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="cd-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <span class="cd-label">Turnaround</span>
+              <span class="cd-value">Most jobs: 1–3 business days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right">
+        <form class="quote-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@yourcompany.com.au" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="04XX XXX XXX" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" placeholder="Your Solar Co." />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" required>
+              <option value="" disabled selected>Select a service...</option>
+              <option>Install-Ready System Design</option>
+              <option>Pylon Layout</option>
+              <option>Powercor Grid Application</option>
+              <option>AusNet Grid Application</option>
+              <option>Job Pack</option>
+              <option>Customer Handover Documentation</option>
+              <option>Multiple Services / Full Package</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Job Details</label>
+            <textarea id="message" rows="4" placeholder="System size, site address, any specifics we should know..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            Send My Job Details
+            <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+          </button>
+          <p id="form-msg" class="form-success" style="display:none;">
+            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Thanks! We'll be in touch within 24 hours.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-mark logo-mark--sm">
+              <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#f97316"/><path d="M16 6L8 12V20L16 26L24 20V12L16 6Z" fill="white" opacity="0.9"/><circle cx="16" cy="16" r="4" fill="#f97316"/></svg>
+            </div>
+            <div class="logo-text-block">
+              <span class="logo-name">Graphite Energy Co.</span>
+              <span class="logo-tagline">Solar Back-Office Specialists</span>
+            </div>
+          </div>
+          <p class="footer-desc">Remote solar design and documentation for Australian solar installers. Clean, compliant, and ready to go.</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Services</h5>
+          <a href="#services">System Designs</a>
+          <a href="#services">Pylon Layouts</a>
+          <a href="#services">Grid Applications</a>
+          <a href="#services">Job Packs</a>
+          <a href="#services">Handover Docs</a>
+        </div>
+        <div class="footer-links-col">
+          <h5>Company</h5>
+          <a href="#about">About Us</a>
+          <a href="#how">How It Works</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact">Get a Quote</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Graphite Energy Co. All rights reserved.</p>
+        <p>Victoria, Australia &nbsp;|&nbsp; hello@graphiteenergy.com.au</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const el = document.querySelector(a.getAttribute('href'));
+        if (el) el.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Sticky nav
+    window.addEventListener('scroll', () => {
+      document.querySelector('.nav').classList.toggle('nav--scrolled', window.scrollY > 20);
+    });
+
+    // Mobile nav
+    function toggleMenu() {
+      document.getElementById('navMobile').classList.toggle('open');
+    }
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      const msg = document.getElementById('form-msg');
+      const btn = e.target.querySelector('.btn-submit');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      setTimeout(() => {
+        msg.style.display = 'flex';
+        btn.style.display = 'none';
+        e.target.reset();
+      }, 800);
+    }
+
+    // Scroll reveal
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.service-card, .step-card, .about-feature, .stat').forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
